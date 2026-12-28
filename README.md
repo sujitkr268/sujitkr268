@@ -167,9 +167,15 @@
 
 ---
 
-## 📊 GitHub & Coding Analytics
+## 📊 Developer Dashboard & Live Activity
 
 <div align="center">
+
+  <a href="https://sujitkr.vercel.app">
+    <img src="./assets/dashboard.svg" alt="Sujit Kumar Developer Instrument Dashboard" width="100%" />
+  </a>
+
+  <br/><br/>
 
   <a href="https://github.com/sujitkr268">
     <img src="https://ghchart.rshah.org/58A6FF/sujitkr268" alt="GitHub Contribution Calendar" width="95%" />
@@ -183,12 +189,6 @@
   &nbsp;
   <a href="https://leetcode.com/u/sujit-kumar-o/">
     <img src="https://leetcard.jacoblin.cool/sujit-kumar-o?theme=tokyonight&font=Inter&border=0&radius=8" height="175" alt="LeetCode Live Stats" />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/sujitkr268?tab=repositories">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujitkr268&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" />
   </a>
 
 </div>
