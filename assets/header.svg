@@ -132,14 +132,10 @@
       Full-Stack &amp; Applied AI Developer  •  B.Tech CSE @ HIT (9.06 CGPA)
     </text>
 
-    <!-- Animated Status Pill -->
+    <!-- Status Pill -->
     <g transform="translate(425, 198)">
       <rect width="350" height="34" rx="17" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
-      <circle cx="22" cy="17" r="4.5" fill="#22c55e">
-        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
-        <animate attributeName="r" values="4.5;5.5;4.5" dur="1.8s" repeatCount="indefinite"/>
-      </circle>
-      <text x="186" y="22" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600" fill="#94a3b8">
+      <text x="175" y="22" text-anchor="middle" font-family="'Segoe UI', Inter, sans-serif" font-size="13.5" font-weight="600" fill="#94a3b8">
         Building Next.js, FastAPI &amp; LangGraph Systems
       </text>
     </g>

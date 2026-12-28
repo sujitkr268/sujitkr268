@@ -31,10 +31,7 @@
   <rect x="2" y="32" width="1196" height="16" fill="#161b22"/>
   <line x1="2" y1="48" x2="1198" y2="48" stroke="#30363d" stroke-width="1"/>
 
-  <circle cx="26" cy="25" r="5" fill="#3fb950">
-    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="42" y="30" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#e6edf3">
+  <text x="24" y="30" font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#e6edf3">
     sujitkr268 // DEVELOPER INSTRUMENT DASHBOARD
   </text>
   <text x="1174" y="30" text-anchor="end" font-family="'Fira Code', monospace" font-size="12" fill="#8b949e">
