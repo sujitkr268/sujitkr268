@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=SUJIT%20KUMAR&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20Applied%20AI%20Developer%20%7C%20B.Tech%20CSE%20%40%20HIT&descSize=17&descAlignY=62&descAlign=50" alt="Sujit Kumar Banner" />
+<img width="100%" src="./assets/header.svg" alt="Sujit Kumar Animated Banner" />
 
 </div>
 
